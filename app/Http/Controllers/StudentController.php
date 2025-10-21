@@ -10,7 +10,7 @@ class StudentController extends Controller
     {
         $students = [
         [
-            'name' => 'Nizar Rahman',
+            'name' => 'Muhamad Nizar Rahman',
             'major' => 'Sistem Informasi Kota Cerdas',
             'age' => 24,
             'courses' => ['Web Programming', 'Database Systems', 'Mobile App Development'],
